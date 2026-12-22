@@ -1,18 +1,20 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="mohamefayez — Computer vision and interactive graphics">
+  <img src="./banner.svg" width="100%" alt="mohamefayez — Full-Stack Developer">
   <p><a href="https://github.com/mohamefayez?tab=repositories"><strong>Browse my projects · تصفّح مشاريعي</strong></a></p>
 </div>
 
-### Lumen X-Ray
+### Full-Stack Developer
 
-Pinch your thumb and index finger to draw a window in the air. My Python app tracks your movements and overlays a 3D skull and arm bones inside that window.
+I build web apps from the interface to the API and database. I also use this space to share programming experiments, from Python tools to real-time 3D graphics.
 
 <div dir="rtl">
 
-ضمّ الإبهام والسبابة وارسم نافذة في الهوا. جوّه النافذة هتشوف جمجمة وعظام دراع افتراضية بتتحرك معاك لحظة بلحظة.
+بطوّر تطبيقات ويب من أول الواجهة اللي بتتعامل معاها لحد السيرفر وقاعدة البيانات. وبشارك هنا تجاربي في البرمجة، من أدوات بايثون لحد الرسومات ثلاثية الأبعاد.
 
 **جاي من تيك توك؟** افتح [المشاريع المنشورة](https://github.com/mohamefayez?tab=repositories) واختار اسم المشروع اللي شفته. عشان تنزّل الكود، اضغط على **Code** وبعدها **Download ZIP**.
 
 </div>
 
-**Tools I use** &nbsp; · &nbsp; Python &nbsp; / &nbsp; OpenCV &nbsp; / &nbsp; MediaPipe &nbsp; / &nbsp; ModernGL
+### Project spotlight · Lumen X-Ray
+
+One of my Python experiments uses hand tracking to let you draw a window in the air. Move your head or arm through it and a 3D skeleton follows your movements.
