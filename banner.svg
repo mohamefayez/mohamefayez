@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="title">
+  <title id="title">mohamefayez · Computer vision and interactive graphics</title>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#0d101d"/><stop offset="1" stop-color="#211a3a"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#c2aafa" opacity=".22"/></pattern>
+    <linearGradient id="s"><stop stop-color="#93ffdf"/><stop offset="1" stop-color="#c5a0ff"/></linearGradient>
+  </defs>
+  <rect width="1000" height="222" rx="14" fill="url(#bg)"/>
+  <rect x="570" y="3" width="420" height="216" fill="url(#dots)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="48" y="64" fill="#8cffe0" font-family="monospace" font-size="15" letter-spacing="3">PYTHON  /  REAL-TIME 3D</text>
+    <text x="45" y="129" fill="#faf9ff" font-size="60" font-weight="700" letter-spacing="-2">mohamefayez</text>
+    <text x="49" y="172" fill="#c1bdd9" font-size="23">Computer vision and interactive graphics</text>
+  </g>
+  <g transform="translate(805 111)" fill="none" stroke="url(#s)">
+    <path d="M-104-55v-24h24M80-79h24v24M104 55v24H80M-80 79h-24V55" stroke-width="2.5"/>
+    <g stroke-width="1.6">
+      <ellipse rx="82" ry="32" transform="rotate(28)"/>
+      <ellipse rx="82" ry="32" transform="rotate(-28)"/>
+      <ellipse rx="73" ry="27" transform="rotate(90)"/>
+      <circle r="45" opacity=".42"/>
+    </g>
+    <circle r="9" fill="#94ffe2" stroke="none"/>
+    <circle cx="-72" cy="-38" r="4" fill="#b49cff" stroke="none"/>
+    <circle cx="72" cy="-38" r="4" fill="#94ffe2" stroke="none"/>
+  </g>
+</svg>
