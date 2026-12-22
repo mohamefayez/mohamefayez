@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="mohamefayez — Full-Stack Developer">
+  <img src="./banner.svg?v=fullstack" width="100%" alt="mohamefayez — Full-Stack Developer">
   <p><a href="https://github.com/mohamefayez?tab=repositories"><strong>Browse my projects · تصفّح مشاريعي</strong></a></p>
 </div>
 
